@@ -1,0 +1,67 @@
+[0.003s] Invoking command in '/home/ubuntu/sor-ros-session1/build/erc_sor_ros_session1': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake /home/ubuntu/sor-ros-session1/erc_sor_ros_session1 -DCMAKE_INSTALL_PREFIX=/home/ubuntu/sor-ros-session1/install/erc_sor_ros_session1
+[0.066s] -- The C compiler identification is GNU 13.3.0
+[0.117s] -- The CXX compiler identification is GNU 13.3.0
+[0.124s] -- Detecting C compiler ABI info
+[0.152s] -- Detecting C compiler ABI info - done
+[0.159s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.159s] -- Detecting C compile features
+[0.159s] -- Detecting C compile features - done
+[0.162s] -- Detecting CXX compiler ABI info
+[0.193s] -- Detecting CXX compiler ABI info - done
+[0.196s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.196s] -- Detecting CXX compile features
+[0.196s] -- Detecting CXX compile features - done
+[0.204s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.255s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[0.326s] -- Configuring done (0.3s)
+[0.327s] -- Generating done (0.0s)
+[0.328s] -- Build files have been written to: /home/ubuntu/sor-ros-session1/build/erc_sor_ros_session1
+[0.330s] Invoked command in '/home/ubuntu/sor-ros-session1/build/erc_sor_ros_session1' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake /home/ubuntu/sor-ros-session1/erc_sor_ros_session1 -DCMAKE_INSTALL_PREFIX=/home/ubuntu/sor-ros-session1/install/erc_sor_ros_session1
+[0.330s] Invoking command in '/home/ubuntu/sor-ros-session1/build/erc_sor_ros_session1': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/ubuntu/sor-ros-session1/build/erc_sor_ros_session1 -- -j10 -l10
+[0.342s] Invoked command in '/home/ubuntu/sor-ros-session1/build/erc_sor_ros_session1' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/ubuntu/sor-ros-session1/build/erc_sor_ros_session1 -- -j10 -l10
+[0.345s] Invoking command in '/home/ubuntu/sor-ros-session1/build/erc_sor_ros_session1': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --install /home/ubuntu/sor-ros-session1/build/erc_sor_ros_session1
+[0.347s] -- Install configuration: ""
+[0.347s] -- Installing: /home/ubuntu/sor-ros-session1/install/erc_sor_ros_session1/share/erc_sor_ros_session1/launch
+[0.347s] -- Installing: /home/ubuntu/sor-ros-session1/install/erc_sor_ros_session1/share/erc_sor_ros_session1/launch/.gitkeep
+[0.347s] -- Installing: /home/ubuntu/sor-ros-session1/install/erc_sor_ros_session1/share/erc_sor_ros_session1/launch/check_urdf.launch.py
+[0.347s] -- Installing: /home/ubuntu/sor-ros-session1/install/erc_sor_ros_session1/share/erc_sor_ros_session1/launch/spawn_robot.launch.py
+[0.347s] -- Installing: /home/ubuntu/sor-ros-session1/install/erc_sor_ros_session1/share/erc_sor_ros_session1/launch/world.launch.py
+[0.347s] -- Installing: /home/ubuntu/sor-ros-session1/install/erc_sor_ros_session1/share/erc_sor_ros_session1/worlds
+[0.347s] -- Installing: /home/ubuntu/sor-ros-session1/install/erc_sor_ros_session1/share/erc_sor_ros_session1/worlds/empty.sdf
+[0.347s] -- Installing: /home/ubuntu/sor-ros-session1/install/erc_sor_ros_session1/share/erc_sor_ros_session1/worlds/world.sdf
+[0.347s] -- Installing: /home/ubuntu/sor-ros-session1/install/erc_sor_ros_session1/share/erc_sor_ros_session1/rviz
+[0.347s] -- Installing: /home/ubuntu/sor-ros-session1/install/erc_sor_ros_session1/share/erc_sor_ros_session1/rviz/rviz.rviz
+[0.347s] -- Installing: /home/ubuntu/sor-ros-session1/install/erc_sor_ros_session1/share/erc_sor_ros_session1/rviz/urdf.rviz
+[0.347s] -- Installing: /home/ubuntu/sor-ros-session1/install/erc_sor_ros_session1/share/erc_sor_ros_session1/urdf
+[0.347s] -- Installing: /home/ubuntu/sor-ros-session1/install/erc_sor_ros_session1/share/erc_sor_ros_session1/urdf/materials.xacro
+[0.347s] -- Installing: /home/ubuntu/sor-ros-session1/install/erc_sor_ros_session1/share/erc_sor_ros_session1/urdf/my_robot.xacro
+[0.347s] -- Installing: /home/ubuntu/sor-ros-session1/install/erc_sor_ros_session1/share/erc_sor_ros_session1/urdf/sor_bot.gazebo
+[0.347s] -- Installing: /home/ubuntu/sor-ros-session1/install/erc_sor_ros_session1/share/erc_sor_ros_session1/meshes
+[0.347s] -- Installing: /home/ubuntu/sor-ros-session1/install/erc_sor_ros_session1/share/erc_sor_ros_session1/meshes/mecanum_wheel_left.STL
+[0.347s] -- Installing: /home/ubuntu/sor-ros-session1/install/erc_sor_ros_session1/share/erc_sor_ros_session1/meshes/mecanum_wheel_right.STL
+[0.347s] -- Installing: /home/ubuntu/sor-ros-session1/install/erc_sor_ros_session1/share/erc_sor_ros_session1/meshes/mogi_bot.SLDPRT
+[0.347s] -- Installing: /home/ubuntu/sor-ros-session1/install/erc_sor_ros_session1/share/erc_sor_ros_session1/meshes/mogi_bot.STEP
+[0.347s] -- Installing: /home/ubuntu/sor-ros-session1/install/erc_sor_ros_session1/share/erc_sor_ros_session1/meshes/mogi_bot.STL
+[0.347s] -- Installing: /home/ubuntu/sor-ros-session1/install/erc_sor_ros_session1/share/erc_sor_ros_session1/meshes/mogi_bot.blend
+[0.348s] -- Installing: /home/ubuntu/sor-ros-session1/install/erc_sor_ros_session1/share/erc_sor_ros_session1/meshes/mogi_bot.dae
+[0.348s] -- Installing: /home/ubuntu/sor-ros-session1/install/erc_sor_ros_session1/share/erc_sor_ros_session1/meshes/wheel.SLDPRT
+[0.348s] -- Installing: /home/ubuntu/sor-ros-session1/install/erc_sor_ros_session1/share/erc_sor_ros_session1/meshes/wheel.STEP
+[0.348s] -- Installing: /home/ubuntu/sor-ros-session1/install/erc_sor_ros_session1/share/erc_sor_ros_session1/meshes/wheel.STL
+[0.348s] -- Installing: /home/ubuntu/sor-ros-session1/install/erc_sor_ros_session1/share/erc_sor_ros_session1/meshes/wheel.blend
+[0.348s] -- Installing: /home/ubuntu/sor-ros-session1/install/erc_sor_ros_session1/share/erc_sor_ros_session1/meshes/wheel.dae
+[0.348s] -- Installing: /home/ubuntu/sor-ros-session1/install/erc_sor_ros_session1/share/ament_index/resource_index/package_run_dependencies/erc_sor_ros_session1
+[0.348s] -- Installing: /home/ubuntu/sor-ros-session1/install/erc_sor_ros_session1/share/ament_index/resource_index/parent_prefix_path/erc_sor_ros_session1
+[0.348s] -- Installing: /home/ubuntu/sor-ros-session1/install/erc_sor_ros_session1/share/erc_sor_ros_session1/environment/ament_prefix_path.sh
+[0.348s] -- Installing: /home/ubuntu/sor-ros-session1/install/erc_sor_ros_session1/share/erc_sor_ros_session1/environment/ament_prefix_path.dsv
+[0.348s] -- Installing: /home/ubuntu/sor-ros-session1/install/erc_sor_ros_session1/share/erc_sor_ros_session1/environment/path.sh
+[0.348s] -- Installing: /home/ubuntu/sor-ros-session1/install/erc_sor_ros_session1/share/erc_sor_ros_session1/environment/path.dsv
+[0.348s] -- Installing: /home/ubuntu/sor-ros-session1/install/erc_sor_ros_session1/share/erc_sor_ros_session1/local_setup.bash
+[0.348s] -- Installing: /home/ubuntu/sor-ros-session1/install/erc_sor_ros_session1/share/erc_sor_ros_session1/local_setup.sh
+[0.348s] -- Installing: /home/ubuntu/sor-ros-session1/install/erc_sor_ros_session1/share/erc_sor_ros_session1/local_setup.zsh
+[0.348s] -- Installing: /home/ubuntu/sor-ros-session1/install/erc_sor_ros_session1/share/erc_sor_ros_session1/local_setup.dsv
+[0.348s] -- Installing: /home/ubuntu/sor-ros-session1/install/erc_sor_ros_session1/share/erc_sor_ros_session1/package.dsv
+[0.348s] -- Installing: /home/ubuntu/sor-ros-session1/install/erc_sor_ros_session1/share/ament_index/resource_index/packages/erc_sor_ros_session1
+[0.348s] -- Installing: /home/ubuntu/sor-ros-session1/install/erc_sor_ros_session1/share/erc_sor_ros_session1/cmake/erc_sor_ros_session1Config.cmake
+[0.348s] -- Installing: /home/ubuntu/sor-ros-session1/install/erc_sor_ros_session1/share/erc_sor_ros_session1/cmake/erc_sor_ros_session1Config-version.cmake
+[0.348s] -- Installing: /home/ubuntu/sor-ros-session1/install/erc_sor_ros_session1/share/erc_sor_ros_session1/package.xml
+[0.349s] Invoked command in '/home/ubuntu/sor-ros-session1/build/erc_sor_ros_session1' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --install /home/ubuntu/sor-ros-session1/build/erc_sor_ros_session1
